@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Estate </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <!-- Font Awesome CDN -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body onload="location.href='#home'">
+  <nav class="navbar navbar-expand-lg bg-primary position-sticky top-0" style="z-index: 1000">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="./asserts/real_estate.jpeg" alt="Brand" style="width: 100px; height: auto; padding-left: 20px" />
+      </a>
+      <div class="brand-container">
+        BlueSky Estate
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01"
+        aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+          <li class="nav-item">
+            <a class="nav-link btn btn-primary rounded-3 text-white" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-primary rounded-3 text-white" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-primary rounded-3 text-white" href="#properties">Properties</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-primary rounded-3 text-white" href="#advice">Advice</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-primary rounded-3 text-white" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section hero d-flex flex-column flex-md-row justify-content-between align-items-center py-5"
+    id="home">
+    <div class="hero-container text-center text-md-left mb-4 mb-md-0" style="padding-left: 30px">
+      <h1 class="primary-heading text-primary">Find your Dream Home!</h1>
+
+      <p class="hero-description" style="font-size: 20px" ;>
+        As a leading real estate firm, our company specializes in facilitating
+        seamless house sales. With a commitment to personalized service and
+        market expertise.
+      </p>
+
+      <a href="#properties" class="btn btn-properties btn-lg btn-info mb-4">Properties</a>
+      <a href="#contact" class="btn btn-contact btn-lg btn-success mb-4">Contact</a>
+
+      <p class="hero-prices">Price Starts at</p>
+      <h3 class="hero-price">₹50,00,000+</h3>
+    </div>
+
+    <div class="hero-img-container">
+      <img src="./asserts/first-1.jpg" alt="House" class="hero-img img-fluid rounded-3" style="
+            height: 450px;
+            width: 1500px;
+            padding-left: 50px;
+            padding-right: 50px;
+          " />
+    </div>
+  </section>
+
+  <section class="section py-5" id="about">
+    <h2 class="secondary-heading text-center text-primary mb-4">
+      We handle Everything
+    </h2>
+
+    <p class="hero-description about-description text-center mb-5" style="padding: 20px">
+      We guide clients through every step of the process, ensuring optimal
+      outcomes and a stress-free experience in the dynamic real estate
+      landscape.
+    </p>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="about-box text-center p-4 border rounded shadow-sm">
+            <ion-icon name="home-outline" class="about-logo mb-3" style="font-size: 40px"></ion-icon>
+
+            <h3 class="about-heading text-primary mb-3"><i class="fa-solid fa-house-chimney me-2"></i>Home Appraisal
+            </h3>
+
+            <p class="about-box-description">
+              Our company excels in meticulous home appraisals, leveraging
+              industry expertise to accurately assess property values. With a
+              commitment to precision and thorough analysis, we provide
+              clients with reliable appraisals essential.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="about-box text-center p-4 border rounded shadow-sm">
+            <ion-icon name="people-outline" class="about-logo mb-3" style="font-size: 40px"></ion-icon>
+
+            <h3 class="about-heading text-primary me-2"> <i class="fa-solid fa-money-check-dollar me-2"></i>Price
+              Negotiation</h3>
+
+            <p class="about-box-description">
+              Our company stands as a strategic advocate for our clients,
+              skillfully navigating discussions to secure the most favorable
+              terms. With a focus on maximizing value, we employ effective
+              negotiation techniques to ensure our clients achieve best
+              outcomes.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="about-box text-center p-4 border rounded shadow-sm">
+            <ion-icon name="newspaper-outline" class="about-logo mb-3" style="font-size: 40px"></ion-icon>
+
+
+            <h3 class="about-heading text-primary mb-3"><i class="fa-solid fa-file-invoice me-2"></i>
+              Paperwork Handling
+            </h3>
+
+            <p class="about-box-description">
+              Efficient paperwork handling is a cornerstone of our services,
+              streamlining the often intricate documentation process for
+              clients. Our meticulous approach ensures all necessary paperwork
+              is managed with precision, facilitating an organized real estate
+              experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="properties">
+    <h2 class="secondary-heading text-center mb-4 text-primary">
+      Our Featured Properties For Sale
+    </h2>
+    <p class="hero-description about-description text-center mb-5">
+      In the dynamic world of property sales, our company showcases a diverse
+      portfolio of listings, offering clients a spectrum of options tailored
+      to their unique preferences.
+    </p>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house-0.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Bengaluru, India
+              </p>
+              <h3 class="ternary-heading text-primary">The Luxe Retreat</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹82,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bed me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bath me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-regular fa-map me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                A villa with a swimming pool is often a luxurious and private
+                retreat, combining indoor and outdoor living spaces for
+                relaxation and entertainment. Picture a spacious, elegant
+                structure with open, airy rooms that seamlessly flow into one
+                another, often framed with large glass doors or windows to
+                allow natural light and views of the surrounding landscape.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house-7.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Mumbai, India
+              </p>
+              <h3 class="ternary-heading text-primary">The White Haven</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹65,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bed me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bath me-2"></i>
+                  3 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-regular fa-map me-2"></i>
+                  2048 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                This lavish residence spans over 2000 square feet, featuring
+                high ceilings, custom finishes, and luxurious materials,
+                including marble countertops, hardwood floors, and designer
+                fixtures. The spacious open-concept living area seamlessly
+                connects to a gourmet kitchen, complete with top-of-the-line
+                appliances.A minimalist modern villa with sleek white.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/houses-3.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Pune, India
+              </p>
+              <h3 class="ternary-heading text-primary">The Palm Estate</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹75,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bed me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-solid fa-bath me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded"">
+                    <i class=" fa-regular fa-map me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                Upon entering, you're welcomed by an expansive foyer with
+                soaring ceilings and custom architectural details that create
+                an atmosphere of grandeur. The open floor plan seamlessly
+                connects the living spaces, including a grand living room with
+                a cozy fireplace, a formal dining area, and a chef-inspired
+                kitchen outfitted with state-of-the-art appliances.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-md-6">
+        <img src="./asserts/houses-4.webp" alt="house" class="img-fluid rounded" />
+      </div>
+      <div class="col-md-6">
+        <p class="pt-3"><i class="fa-solid fa-location-dot"></i> Guwahati, India</p>
+
+        <h3 class="h4">The Green Haven</h3>
+        <h4 class="text-primary">₹95,00,000</h4>
+        <div class="d-flex">
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded " id="bed">
+            <i class="fa-solid fa-bed me-2"></i>
+            <span class="property-info">3 Bedrooms</span>
+          </div>
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bath me-2"></i>
+            <span class="property-info">3 Bathrooms</span>
+          </div>
+          <div class="d-flex align-items-center justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-regular fa-map me-2"></i>
+            <span class="property-info">2048 Square feet</span>
+          </div>
+        </div>
+        <p class="mt-3">
+          Welcome to this stunning duplex in the vibrant city of Guwahati, blending modern living with the serene beauty
+          of Assam landscape...
+        </p>
+        <div class="d-flex justify-content-start mt-3">
+          <a href="#" class="btn btn-primary me-2">Take a Tour &rarr;</a>
+          <a href="#" class="btn btn-outline-secondary">
+            <i class="fa-solid fa-share-nodes"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Properties Card 2 -->
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-md-6">
+        <img src="./asserts/house-8.webp" alt="house" class="img-fluid rounded" />
+      </div>
+      <div class="col-md-6">
+        <p class="pt-3"><i class="fa-solid fa-location-dot"></i> Raipur, India</p>
+        <h3 class="h4">Brown Duplex House</h3>
+        <h4 class="text-primary">₹75,00,000</h4>
+        <div class="d-flex">
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bed me-2"></i>
+            <span class="property-info">4 Bedrooms</span>
+          </div>
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bath me-2"></i>
+            <span class="property-info">4 Bathrooms</span>
+          </div>
+          <div class="d-flex align-items-center justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-regular fa-map me-2"></i>
+            <span class="property-info">1024 Square feet</span>
+          </div>
+        </div>
+        <p class="mt-3">
+          Welcome to this beautifully crafted brown duplex, where rustic charm meets modern comfort...
+        </p>
+        <div class="d-flex justify-content-start mt-3">
+          <a href="#" class="btn btn-primary me-2">Take a Tour &rarr;</a>
+          <a href="#" class="btn btn-outline-secondary">
+            <i class="fa-solid fa-share-nodes"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="section" id="properties" style="margin-top: 5%">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house-1.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Bengaluru, India
+              </p>
+              <h3 class="ternary-heading text-primary">The Modern Oasis</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹82,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed  me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath  me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map  me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                Experience luxury living in this stunning modern home! Featuring sleek architectural design, elegant
+                wood
+                paneling, and expansive glass windows, this property blends contemporary style with natural beauty. A
+                perfect blend of comfort and sophistication awaits. Contact us today for more details!
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/houses-2.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Mumbai, India
+              </p>
+              <h3 class="ternary-heading text-primary">The Verdant Brick Haven</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹65,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed  me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath  me-2"></i>
+                  3 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map  me-2"></i>
+                  2048 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                A perfect blend of modern architecture and nature! This stunning contemporary home features a warm brick
+                façade, lush greenery, and spacious balconies for a serene living experience. With an open garage and a
+                rooftop garden, this property offers a perfect mix of style and comfort.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house-5.webp" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Pune, India
+              </p>
+              <h3 class="ternary-heading text-primary"> Luxury Zen Villa</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹75,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed  me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath  me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map  me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                Upon entering, you're welcomed by an expansive foyer with
+                soaring ceilings and custom architectural details that create
+                an atmosphere of grandeur. The open floor plan seamlessly
+                connects the living spaces, including a grand living room with
+                a cozy fireplace, a formal dining area.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-md-6">
+        <img src="./asserts/house-9.jpg" alt="house" class="img-fluid rounded" />
+      </div>
+      <div class="col-md-6">
+        <p class="pt-3"><i class="fa-solid fa-location-dot"></i> Chennai, India</p>
+        <h3 class="h4">White Duplex</h3>
+        <h4 class="text-primary">₹87,00,000</h4>
+        <div class="d-flex">
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bed me-2"></i>
+            <span class="property-info">3 Bedrooms</span>
+          </div>
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bath me-2"></i>
+            <span class="property-info">3 Bathrooms</span>
+          </div>
+          <div class="d-flex align-items-center justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-regular fa-map me-2"></i>
+            <span class="property-info">2048 Square feet</span>
+          </div>
+        </div>
+        <p class="mt-3">
+          Welcome to this stunning white duplex in the heart of Chennai, where modern architecture meets timeless
+          elegance. This beautifully designed property offers a bright and airy atmosphere, characterized by its sleek
+          lines, large windows, and an inviting facade that enhances its curb appeal...
+        </p>
+        <div class="d-flex justify-content-start mt-3">
+          <a href="#" class="btn btn-primary me-2">Take a Tour &rarr;</a>
+          <a href="#" class="btn btn-outline-secondary">
+            <i class="fa-solid fa-share-nodes"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-md-6">
+        <img src="./asserts/house-6.jpg" alt="house" class="img-fluid rounded" />
+      </div>
+      <div class="col-md-6">
+        <p class="pt-3"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</p>
+        <h3 class="h4"> Classic Heritage Villa</h3>
+        <h4 class="text-primary">₹90,00,000</h4>
+        <div class="d-flex">
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bed me-2"></i>
+            <span class="property-info">4 Bedrooms</span>
+          </div>
+          <div class="d-flex align-items-center me-3 justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-solid fa-bath me-2"></i>
+            <span class="property-info">4 Bathrooms</span>
+          </div>
+          <div class="d-flex align-items-center justify-content-center p-1 border rounded" id="bed">
+            <i class="fa-regular fa-map me-2"></i>
+            <span class="property-info">1024 Square feet</span>
+          </div>
+        </div>
+        <p class="mt-3">
+          Welcome to this beautiful family home, a perfect blend of comfort and style nestled in the heart of [mention
+          neighborhood or city]. Set on a peaceful street, this home provides a warm and inviting atmosphere with plenty
+          of space for every member of the family...
+        </p>
+        <div class="d-flex justify-content-start mt-3">
+          <a href="#" class="btn btn-primary me-2">Take a Tour &rarr;</a>
+          <a href="#" class="btn btn-outline-secondary">
+            <i class="fa-solid fa-share-nodes"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <section class="section" id="properties" style="margin-top: 5%">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house10.jpg" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Bengaluru, India
+              </p>
+              <h3 class="ternary-heading text-primary">Modern Harmony Villa</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹82,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed  me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map  me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                Modern elegance meets contemporary design! This beautifully crafted two-story home features a stylish
+                combination of white, brown, and brick textures, creating a sleek and sophisticated look. With spacious
+                balconies, large windows, and a secure gated entrance, this home offers both luxury and comfort.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house11.jpg" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Mumbai, India
+              </p>
+              <h3 class="ternary-heading text-primary">Urban Elegance Villa</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹65,00,000
+              </h3>
+
+
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed me-2"></i>
+                  3 Bedrooms
+                </div>
+
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath me-2"></i>
+                  3 Bathrooms
+                </div>
+
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+
+
+              <p class="properties-description text-muted">
+                Discover modern living in this beautifully designed two-story home! With a sleek and stylish exterior,
+                spacious balconies, and a secure gated entrance, this home offers the perfect blend of elegance and
+                functionality. Surrounded by lush greenery, it provides a serene and comfortable lifestyle.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" target="_blank" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" target="_blank" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <img src="./asserts/house12.jpg" alt="house"
+              class="card-img-top rounded-top card-img-top rounded-top custom-img-height" />
+            <div class="card-body">
+              <p class="card-text text-muted">
+                <i class="fa-solid fa-location-dot"></i> Pune, India
+              </p>
+              <h3 class="ternary-heading text-primary">Golden Horizon Villa</h3>
+              <h3 class="hero-price properties-price text-success">
+                ₹75,00,000
+              </h3>
+              <div class="d-flex justify-content-between">
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bed  me-2"></i>
+                  3 Bedrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-solid fa-bath  me-2"></i>
+                  4 Bathrooms
+                </div>
+                <div class="properties-cards d-flex align-items-center justify-content-center p-1 border rounded">
+                  <i class="fa-regular fa-map  me-2"></i>
+                  1024 Sq Ft
+                </div>
+              </div>
+              <p class="properties-description text-muted">
+                Elegant & Contemporary Living! This stunning modern two-story offering a perfect mix of style and
+                functionality. Featuring spacious balconies, this home is designed for luxury and comfort. With
+                beautiful
+                landscaping and a sleek architectural design, it's the perfect dream home.
+              </p>
+              <div class="d-flex justify-content-between">
+                <a href="#" class="btn btn-primary btn-sm">Take a Tour &rarr;</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section id="advice">
+    <div class="row g-4" style="padding: 20px">
+      <div class="col-md-3 col-12">
+        <div class="card mb-6 mb-lg-0" style="height: 450px">
+          <div class="card-body p-4">
+            <span class="mb-3 d-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                class="bi bi-quote text-light-primary" viewBox="0 0 16 16">
+                <path
+                  d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 9 7.558V11a1 1 0 0 0 1 1h2Zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 3 7.558V11a1 1 0 0 0 1 1h2Z">
+                </path>
+              </svg>
+              <p class="fs-5 text-dark fw-semibold">
+                "From the first showing to the final paperwork, BlueSky Estates was with us every step of the way. Their
+                attention to detail and dedication made buying our new home stress-free and exciting. We couldn’t be
+                happier! Thank you very much BlueSky Estates.."
+              </p>
+              <div class="d-flex mt-4 align-items-center">
+                <img src="./asserts/people-13.jpeg" alt="" class="avatar avatar-md rounded-circle"
+                  style="width: 50px; height: 50px" />
+                <div class="ms-2">
+                  <h5 class="text-primary mb-0">Ronald Richards</h5>
+                  <p class="mb-0 fs-6">Data Analyst</p>
+                </div>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-12">
+        <div class="card mb-6 mb-lg-0" style="height: 450px">
+          <div class="card-body p-4">
+            <span class="mb-3 d-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                class="bi bi-quote text-light-primary" viewBox="0 0 16 16">
+                <path
+                  d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 9 7.558V11a1 1 0 0 0 1 1h2Zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 3 7.558V11a1 1 0 0 0 1 1h2Z">
+                </path>
+              </svg>
+              <p class="fs-5 text-dark fw-semibold">
+                "Working with BlueSky Estates was an absolute pleasure! They understood our needs and found us the
+                perfect
+                home in no time. The entire process was smooth, and their team was incredibly professional. Highly
+                recommended!"
+              </p>
+              <div class="d-flex mt-4 align-items-center">
+                <img src="./asserts/people-12.jpeg" alt="" class="avatar avatar-md rounded-circle"
+                  style="width: 50px; height: 50px" />
+                <div class="ms-2">
+                  <h5 class="text-primary mb-0">Emily T</h5>
+                  <p class="mb-0 fs-6">Bank Manager</p>
+                </div>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3 col-12">
+        <div class="card mb-6 mb-lg-0" style="height: 450px">
+          <div class="card-body p-4">
+            <span class="mb-3 d-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                class="bi bi-quote text-light-primary" viewBox="0 0 16 16">
+                <path
+                  d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 9 7.558V11a1 1 0 0 0 1 1h2Zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 3 7.558V11a1 1 0 0 0 1 1h2Z">
+                </path>
+              </svg>
+              <p class="fs-5 text-dark fw-semibold">
+                "We were nervous about selling our home, but BlueSky Estates handled everything effortlessly. Their
+                marketing strategy and negotiation skills got us a great deal, and we sold faster than expected! Highly
+                recommended!""
+              </p>
+              <div class="d-flex mt-4 align-items-center">
+                <img src="./asserts/people-11.jpeg" alt="" class="avatar avatar-md rounded-circle"
+                  style="width: 50px; height: 50px" />
+                <div class="ms-2">
+                  <h5 class="text-primary mb-0">Angela U</h5>
+                  <p class="mb-0 fs-6">FSD</p>
+                </div>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-12">
+        <div class="card mb-6 mb-lg-0" style="height: 450px">
+          <div class="card-body p-4">
+            <span class="mb-3 d-block">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor"
+                class="bi bi-quote text-light-primary" viewBox="0 0 16 16">
+                <path
+                  d="M12 12a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1h-1.388c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 9 7.558V11a1 1 0 0 0 1 1h2Zm-6 0a1 1 0 0 0 1-1V8.558a1 1 0 0 0-1-1H4.612c0-.351.021-.703.062-1.054.062-.372.166-.703.31-.992.145-.29.331-.517.559-.683.227-.186.516-.279.868-.279V3c-.579 0-1.085.124-1.52.372a3.322 3.322 0 0 0-1.085.992 4.92 4.92 0 0 0-.62 1.458A7.712 7.712 0 0 0 3 7.558V11a1 1 0 0 0 1 1h2Z">
+                </path>
+              </svg>
+              <p class="fs-5 text-dark fw-semibold">
+                "As first-time homebuyers, we had many questions, but BlueSky Estates patiently guided us through the
+                process. Their knowledge and honesty gave us the confidence to make the right choice. Thank you for
+                making
+                our dream a reality!"
+              </p>
+              <div class="d-flex  align-items-center" style="padding: 25px">
+                <img src="./asserts/people-12.jpeg" alt="" class="avatar avatar-md rounded-circle"
+                  style="width: 50px; height: 50px" />
+                <div class="ms-2">
+                  <h5 class="text-primary mb-0">Sarah & James</h5>
+                  <p class="mb-0 fs-6">Senior Data Analyst</p>
+                </div>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="container-fluid py-5 p-5" id="contact">
+    <div class="row">
+      <div class="col-md-6 col-sm-12 mb-4 mb-md-0">
+        <div class="bg-light p-4 rounded shadow-sm">
+          <h3 class="display-4 mb-4">Contact Us</h3>
+          <p class="lead mb-4">
+            We're here to help you find your dream home! Please reach out, and
+            we'll assist you in every way possible.
+          </p>
+
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your full name" />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" />
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tell us your expectations"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+      
+  </section>
+
+  <footer class="text-center text-lg-start bg-light text-muted">
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+      <div class="me-5 d-none d-lg-block">
+        <span>Connect with us on social media:</span>
+      </div>
+
+      <div>
+        <a href="#" class="me-4 text-reset">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="#" class="me-4 text-reset">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="me-4 text-reset">
+          <i class="fab fa-google"></i>
+        </a>
+        <a href="#" class="me-4 text-reset">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/charan-kumar-bommakanti" class="me-4 text-reset" target="_blank"
+          rel="noopener noreferrer">
+          <i class="fab fa-linkedin"></i>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="text-muted">
+      <div class="container text-center text-md-start mt-5">
+        <div class="row mt-3">
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <h6 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-home me-3"></i> BlueSky Estate
+            </h6>
+            <p>
+              We help you find your dream property. Whether you're looking for
+              a home, commercial property, or vacation rental, we are here to
+              help you every step of the way!
+            </p>
+          </div>
+
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+            <h6 class="text-uppercase fw-bold mb-4">Services</h6>
+            <p><a href="#" class="text-reset">Buy Property</a></p>
+            <p><a href="#" class="text-reset">Rent Property</a></p>
+            <p><a href="#" class="text-reset">Sell Property</a></p>
+            <p><a href="#" class="text-reset">Property Management</a></p>
+          </div>
+
+          <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+            <h6 class="text-uppercase fw-bold mb-4">Useful Links</h6>
+            <p><a href="#" class="text-reset">About Us</a></p>
+            <p><a href="#" class="text-reset">Contact</a></p>
+            <p><a href="#" class="text-reset">FAQ</a></p>
+            <p><a href="#" class="text-reset">Terms & Conditions</a></p>
+          </div>
+
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <h6 class="text-uppercase fw-bold mb-4">Contact Us</h6>
+            <p>
+              <i class="fas fa-map-marker-alt me-3"></i> JNTU Hyderabad, TELANGANA,
+              India
+            </p>
+            <p><i class="fas fa-envelope me-3"></i> info@realestateco.com</p>
+            <p><i class="fas fa-phone me-3"></i> +01 234 567 88</p>
+            <p><i class="fas fa-fax me-3"></i> +01 234 567 89</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05)">
+      © 2021 Real Estate Co. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
